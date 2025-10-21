@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Mentor | Pricing</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      position: relative;
+      background-color: hsl(240, 78%, 98%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      min-height: 90vh;
+      
+      
+    }
+
+    
+    .container img.bg-top {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 300px;
+      height: auto;
+      z-index: 0;
+      opacity: 0.9;
+    }
+
+    .container img.bg-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 300px;
+      height: auto;
+      z-index: 0;
+      opacity: 0.9;
+    }
+
+    .text {
+      text-align: center;
+      margin-bottom: 40px;
+      z-index: 1;
+    
+    }
+
+    .text h2 {
+      color: hsl(232, 13%, 33%);
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+
+    .boxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      
+      z-index: 1;
+    }
+
+    .box1, .box2, .box3 {
+      width: 350px;
+      border-radius: 10px;
+      padding: 25px;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      
+    }
+
+    
+
+    .box1, .box3 {
+      background-color: hsl(233, 16%, 68%);
+      height: 450px;
+    }
+
+    .box2 {
+      background-color: hsl(234, 14%, 54%);
+      height: 500px;
+    }
+
+    button {
+      background-color: white;
+      color: hsl(233, 13%, 49%);
+      border: none;
+      border-radius: 5px;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: hsl(233, 13%, 49%);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="bg-top.svg" alt="Top background" class="bg-top">
+    <img src="bg-bottom.svg" alt="Bottom background" class="bg-bottom">
+
+    <div class="text">
+      <h2>Our Pricing</h2>
+      <p>Annually | Monthly</p>
+    </div>
+
+    <div class="boxes">
+      <div class="box1">
+        <div>
+          <h3>Basic</h3>
+          <h1>$19.99</h1>
+          <P>____________________________</P>
+          <p>500 GB Storage</p>
+          <p>____________________________</p>
+          <p>2 Users Allowed</p>
+          <p>____________________________</p>
+          <p>Send up to 3 GB</p>
+        </div>
+        <button>LEARN MORE</button>
+      </div>
+
+      <div class="box2">
+        <div>
+          <h3>Professional</h3>  
+          <h1>$24.99</h1>
+          <p>____________________________</p>
+          <p>1 TB Storage</p>
+          <p>____________________________</p>
+          <p>5 Users Allowed</p>
+          <p>____________________________</p>
+          <p>Send up to 10 GB</p>
+        </div>
+        <button>LEARN MORE</button>
+      </div>
+
+      <div class="box3">
+        <div>
+          <h3>Master</h3>
+          <h1>$39.99</h1>
+          <p>____________________________</p>
+          <p>2 TB Storage</p>
+          <p>____________________________</p>
+          <p>10 Users Allowed</p>
+          <P>____________________________</P>
+          <p>Send up to 20 GB</p>
+        </div>
+        <button>LEARN MORE</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
